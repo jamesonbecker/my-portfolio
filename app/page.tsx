@@ -1,13 +1,10 @@
-import Image from "next/image";
-import GithubLink from "./components/icons/githublink";
-import LinkedInLink from "./components/icons/linkedinlink";
 import Card from "./components/card";
-import { Link } from "lucide-react";
+import NavLink from "./components/navlink";
 
 export default function Home() {
   return (
     <div className='flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-cyan-950'>
-      <main className='flex min-h-screen flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start'>
+      <main className='flex min-h-screen flex-col items-center justify-between py-16 px-16 md:py-32 bg-white dark:bg-black sm:items-start'>
         <div className='flex flex-col items-center gap-6 text-center sm:items-start sm:text-left'>
           <h5 className='max-w-md text-lg leading-8 text-zinc-600 dark:text-purple-500'>
             Hello, my name is
@@ -29,7 +26,8 @@ export default function Home() {
             learning with a job in that career field.
           </p>
         </div>
-        <div className='p-4 grid grid-rows-1 md:grid-rows-2 lg:grid-rows-3 gap-4'>
+        <h1 className='pt-10 pb-4 max-w-xl text-4xl lg:text-7xl md:text-5xl md:pt-20 font-semibold leading-10 tracking-tight text-black dark:text-zinc-50'>Projects</h1>
+        <div className='grid grid-rows-1 md:grid-rows-2 lg:grid-rows-3 gap-4'>
           <a
             href='https://imwa-project-app-2gyjc.ondigitalocean.app'
             target='_blank'
@@ -38,7 +36,7 @@ export default function Home() {
           >
             <Card
               title='Inventory Management Web Application'
-              description='This is a basic card component built with TailwindCSS'
+              description='A supply chain application, that allows inventory management, procurement, order fulfillment, and provides custom reports.'
               imageUrl='/imwa-screenshot.jpg'
               altText='IMWA Project'
             ></Card>
@@ -51,7 +49,7 @@ export default function Home() {
           >
             <Card
               title='Taniti Island'
-              description='This is a basic card component built with TailwindCSS'
+              description='A website of the fictional island of Taniti, I created for a UX Design course while attending WGU.'
               imageUrl='/taniti-screenshot.jpg'
               altText='Taniti Island Project'
             ></Card>
@@ -64,15 +62,31 @@ export default function Home() {
           >
             <Card
               title='Pet Advice'
-              description='This is a basic card component built with TailwindCSS'
+              description='A website for the fictional company Paradigm Pet Professionals, I created for a UI Design course while attending WGU.'
               imageUrl='/petadvice-screenshot.jpg'
               altText='Pet Advice Project'
             ></Card>
           </a>
         </div>
-        <div className='flex flex-col gap-4 text-base font-medium sm:flex-row'>
-          <GithubLink></GithubLink>
-          <LinkedInLink></LinkedInLink>
+        <div className='p-8 flex flex-col gap-4 text-base font-medium sm:flex-row md:p-2'>
+          <NavLink
+            href='https://github.com/jamesonbecker'
+            name='FaGithub'
+            size='40'
+            color='oklch(60.6% 0.25 292.717)'
+          ></NavLink>
+          <NavLink
+            href='https://www.linkedin.com/in/jameson-becker'
+            name='FaLinkedin'
+            size='40'
+            color='oklch(60.6% 0.25 292.717)'
+          ></NavLink>
+          <NavLink
+            href='https://www.facebook.com/jameson.h.becker'
+            name='FaFacebook'
+            size='40'
+            color='oklch(60.6% 0.25 292.717)'
+          ></NavLink>
         </div>
       </main>
     </div>
