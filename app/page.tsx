@@ -13,20 +13,23 @@ export default function Home() {
             Jameson Becker
           </h1>
           <p className='max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400'>
-            I recently graduated with a{" "}
+            I am a recent graduate with a degree in{" "}
             <a
               href='https://1drv.ms/b/c/797d796e4dd9492c/IQAsSdlNbnl9IIB5uCIEAAAAARxiqoVsfh3d0zwJtE_bM6s?e=JCmJLi'
               target='_blank'
               rel='noopener noreferrer'
               className='font-medium text-zinc-950 dark:text-purple-500'
             >
-              Bachelor of Science in Software Engineering
+              Software Engineering
             </a>{" "}
-            from Western Governors University and I am looking to further that
-            learning with a job in that career field.
+            from Western Governors University. I have a passion for programming
+            and problem solving, and am enthusiastic to continue in this career
+            field.
           </p>
         </div>
-        <h1 className='pt-10 pb-4 max-w-xl text-4xl lg:text-7xl md:text-5xl md:pt-20 font-semibold leading-10 tracking-tight text-black dark:text-zinc-50'>Projects</h1>
+        <h1 className='pt-10 pb-4 max-w-xl text-4xl lg:text-7xl md:text-5xl md:pt-20 font-semibold leading-10 tracking-tight text-black dark:text-zinc-50'>
+          Projects
+        </h1>
         <div className='grid grid-rows-1 md:grid-rows-2 lg:grid-rows-3 gap-4'>
           <a
             href='https://imwa-project-app-2gyjc.ondigitalocean.app'
@@ -39,6 +42,7 @@ export default function Home() {
               description='A supply chain application, that allows inventory management, procurement, order fulfillment, and provides custom reports.'
               imageUrl='/imwa-screenshot.jpg'
               altText='IMWA Project'
+              tools='Angular, Spring Boot, MySQL, hosted on DigitalOcean'
             ></Card>
           </a>
           <a
@@ -52,6 +56,7 @@ export default function Home() {
               description='A website of the fictional island of Taniti, I created for a UX Design course while attending WGU.'
               imageUrl='/taniti-screenshot.jpg'
               altText='Taniti Island Project'
+              tools='HTML, CSS, hosted on Netlify'
             ></Card>
           </a>
           <a
@@ -65,6 +70,7 @@ export default function Home() {
               description='A website for the fictional company Paradigm Pet Professionals, I created for a UI Design course while attending WGU.'
               imageUrl='/petadvice-screenshot.jpg'
               altText='Pet Advice Project'
+              tools='HTML, CSS, hosted on Netlify'
             ></Card>
           </a>
         </div>
