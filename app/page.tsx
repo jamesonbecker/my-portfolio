@@ -13,13 +13,13 @@ export default function Home() {
           <h1 className='max-w-xl text-4xl lg:text-7xl md:text-5xl font-semibold leading-10 tracking-tight text-zinc-50'>
             Jameson Becker
           </h1>
-          <p className='max-w-md text-lg leading-8 text-zinc-400'>
+          <p className='max-w-lg text-lg leading-8 text-zinc-400'>
             I am a recent graduate with a degree in{" "}
             <a
               href='https://1drv.ms/b/c/797d796e4dd9492c/IQAsSdlNbnl9IIB5uCIEAAAAARxiqoVsfh3d0zwJtE_bM6s?e=JCmJLi'
               target='_blank'
               rel='noopener noreferrer'
-              className='font-medium text-purple-500'
+              className='font-medium text-purple-500 hover:underline'
             >
               Software Engineering
             </a>{" "}
@@ -43,7 +43,7 @@ export default function Home() {
           ></NavLink>
         </div>
 
-        <h1 className='pt-10 pb-4 max-w-xl text-4xl lg:text-7xl md:text-5xl md:pt-20 font-semibold leading-10 tracking-tight text-zinc-50'>
+        <h1 className='pt-10 pb-4 max-w-xl text-4xl lg:text-7xl md:text-5xl md:pt-16 font-semibold leading-10 tracking-tight text-zinc-50'>
           Projects
         </h1>
         <div className='grid grid-rows-1 md:grid-rows-2 lg:grid-rows-3 gap-4'>
