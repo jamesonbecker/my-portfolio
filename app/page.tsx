@@ -28,7 +28,7 @@ export default function Home() {
             field.
           </p>
         </div>
-        <div className='p-8 flex flex-col gap-4 text-base font-medium sm:flex-row md:p-2'>
+        <div className='p-8 flex flex-col gap-4 font-medium sm:flex-row md:p-2'>
           <NavLink
             href='https://github.com/jamesonbecker'
             name='FaGithub'
@@ -46,7 +46,7 @@ export default function Home() {
         <h1 className='pt-10 pb-4 max-w-xl text-4xl lg:text-7xl md:text-5xl md:pt-16 font-semibold leading-10 tracking-tight text-zinc-50'>
           Projects
         </h1>
-        <div className='grid grid-rows-1 md:grid-rows-2 lg:grid-rows-3 gap-4'>
+        <div className='grid grid-rows-1 md:grid-rows-2 lg:grid-rows-3 gap-4 justify-center'>
           <a
             href='https://imwa-project-app-2gyjc.ondigitalocean.app'
             target='_blank'

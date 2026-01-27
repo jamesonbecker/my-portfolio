@@ -5,11 +5,11 @@ const NavLink = ({ href, name, size, color }) => {
   return (
     <a
       href={href}
-      className='flex h-12 w-full items-center justify-center shadow-xl hover:shadow-sky-700'
+      className='flex w-full items-center justify-center shadow-xl'
       target='_blank'
       rel='noopener noreferrer'
     >
-      <IconComponent size={size} color={color} />
+      <IconComponent size={size} color={color} className='hover:bg-purple-950' />
     </a>
   );
 };
